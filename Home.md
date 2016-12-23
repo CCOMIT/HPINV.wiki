@@ -24,6 +24,3 @@ o	Do you accept Medicaid patients (maybe)
 •	A report/export needs to be generated of all none responders for targeted other contact methods.
  
 Please let me know if you have any questions or other comments.
-I’ll be out after tomorrow until the 5th.  Hopefully you can work with PJ to keep things moving.
-
-Duane
